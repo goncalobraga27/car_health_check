@@ -1,0 +1,1 @@
+from src import insert_data

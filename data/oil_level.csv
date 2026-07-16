@@ -1,0 +1,7 @@
+date,oil_insertion,mileage,state,interval_mileage_after_reoil
+24/04/2026,2,145890,OK,
+,0,146390,OK,500
+,0,146890,OK,1000
+17/06/2026,1,147107,OK,
+,0,147607,OK,500
+,0,148107,,1000
